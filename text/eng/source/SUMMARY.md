@@ -1,6 +1,8 @@
 # Summary
 
-[Cover](./misc/cover.md)
+[Front Cover](./misc/front_cover.md)
+
+---
 
 # The Beginning of Quantum Computing
 
@@ -68,3 +70,7 @@
 * [Implementation of Quantum Computers]()
 * [Ethics of Quantum Computing]()
 * [Now and Beyond]()
+
+---
+
+[Back Cover](./misc/back_cover.md)
