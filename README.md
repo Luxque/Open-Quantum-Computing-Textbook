@@ -124,7 +124,7 @@ Please refer to the corresponding licenses for different components of the repos
 
 ### Code
 
-Any source code that resides outside [`text/`](./text/) is licensed under the [MIT License](https://mit-license.org/).
+Any source code that resides outside [`text/`](./text/) and [`figure/`](./figure/) is licensed under the [MIT License](https://mit-license.org/).
 
 You may:
 * **Commercial Use**: The licensed material and derivatives may be used for commercial purposes;
